@@ -5,21 +5,21 @@
 class Aisomnia < Formula
   desc "Keep your Mac awake for the work, locked for compliance, asleep when the lid closes"
   homepage "https://github.com/lidow/aisomnia"
-  version "0.1.1"
+  version "0.1.2"
   license "MIT"
   depends_on :macos
 
   if Hardware::CPU.intel?
-    url "https://github.com/lidow/aisomnia/releases/download/v0.1.1/aisomnia_0.1.1_darwin_amd64.tar.gz"
-    sha256 "22df2e78dab9c2357f7f8e8cc49ce721e1ee2942be6be92257ba1ddd4d4c41ee"
+    url "https://github.com/lidow/aisomnia/releases/download/v0.1.2/aisomnia_0.1.2_darwin_amd64.tar.gz"
+    sha256 "d4737d34b8391e460c4ff2161622f769640cd4f9183fb905326f7d6897ee181e"
 
     define_method(:install) do
       bin.install "aisomnia"
     end
   end
   if Hardware::CPU.arm?
-    url "https://github.com/lidow/aisomnia/releases/download/v0.1.1/aisomnia_0.1.1_darwin_arm64.tar.gz"
-    sha256 "3a1ffbda77928dfc348ad1e4e535166415d8ca6da4e49018e1b7b5de1a003cdf"
+    url "https://github.com/lidow/aisomnia/releases/download/v0.1.2/aisomnia_0.1.2_darwin_arm64.tar.gz"
+    sha256 "dc72339ded9c75f95825f81c0c10ce761130a749f5744955e1f449abd8a38ff1"
 
     define_method(:install) do
       bin.install "aisomnia"
